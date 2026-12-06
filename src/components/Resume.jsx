@@ -62,7 +62,7 @@ const ResumePageSection = ({ isVisible, sectionRef, isHovered, setIsHovered }) =
         <div className="resumesectionresume d-flex rounded-4 overflow-hidden border border-dark flex-column flex-lg-row" style={{ 
           width: isMobile ? '95vw' : window.innerWidth < 1200 ? '90vw' : '1152px', 
           maxWidth: '1152px',
-          height: isMobile ? 'auto' : '300vh',
+          height: isMobile ? 'auto' : 'auto',
           backgroundColor: '#0D0D0D'
         }}>
           {/* LEFT COLUMN */}
@@ -133,7 +133,7 @@ const ResumePageSection = ({ isVisible, sectionRef, isHovered, setIsHovered }) =
                   { name: 'SEO', percent: 80, delay: '0.5s' },
                   { name: 'Figma/Canva', percent: 90, delay: '0.6s' },
                   { name: 'MySQL / SQL', percent: 85, delay: '0.7s' },
-                  { name: 'Shopify', percent: 60, delay: '0.8s' },
+                  { name: 'Shopify', percent: 80  , delay: '0.8s' },
                   { name: 'Bootstrap/Tailwind CSS', percent: 95, delay: '0.9s' },
                   { name: 'XML/JSON', percent: 99, delay: '1s' },
                   { name: 'MS office', percent: 95, delay: '1.1s' },
@@ -255,6 +255,47 @@ const ResumePageSection = ({ isVisible, sectionRef, isHovered, setIsHovered }) =
                   {/* Job 3 */}  <div data-aos="fade-right" data-aos-offset="100" data-aos-easing="ease-in-sine" className="flex justify-center items-center">
                 <div className="d-flex align-items-center" style={{ marginTop: '30px' }}>
                   <Circle width={12} height={12} stroke="gray" fill="#3D3D3D" strokeWidth={3} />
+                  <span className="text-white fs-5 fw-bold ms-4" style={{ fontSize: isMobile ? '15px' : '18px' }}>SEO Analyst
+</span>
+                </div>
+                <div className="company mt-1">
+                  <div className="d-flex align-items-center flex-wrap" style={{ paddingLeft: isMobile ? '24px' : '36px' }}>
+                    <h4 className="fw-bolder mb-0" style={{ fontSize: isMobile ? '13px' : '14px', color: '#ffffff99' }}>
+Artifin Accountants                    </h4>
+                    <ul className="mb-0 d-flex align-items-center gap-4 flex-wrap" style={{ listStyleType: 'square', paddingLeft: '8px', margin: 0, marginLeft: isMobile ? '2px' : '4px' }}>
+                      <li className="ms-3" style={{ fontSize: isMobile ? '12px' : '14px', color: '#ffffff99', paddingLeft: '2px' }}>
+                        On-site
+                      </li>
+                      <li style={{ fontSize: isMobile ? '12px' : '14px', color: '#ffffff99', paddingLeft: '2px' }}>
+                     Nov 2026 – Present
+                      </li>
+                    </ul>
+                  </div>
+                  <div className="companypara mt-2" style={{ marginLeft: isMobile ? '8px' : '13px' }}>
+                    <ul className="companyul ps-0">
+                      <li className="companyli fs-6 mb-2" style={{ color: '#ffffff99', fontSize: isMobile ? '13px' : '15px' }}>
+                        <span className="ms-2">Research with Google AdsKeyword Plannerand Semrush;analyze competitors for ranking opportunities.</span>
+                      </li>
+                      <li className="companyli fs-6 mb-2" style={{ color: '#ffffff99', fontSize: isMobile ? '13px' : '15px' }}>
+                        <span className="ms-2">Optimize meta tags, headings, URLs, internal links, and content; fix indexing issues.</span>
+                      </li>
+                      <li className="companyli fs-6 mb-2" style={{ color: '#ffffff99', fontSize: isMobile ? '13px' : '15px' }}>
+                        <span className="ms-2"> Build quality backlinks through ethical link-building and guest-posting strategies.</span>
+                      </li>
+                      <li className="companyli fs-6 mb-2" style={{ color: '#ffffff99', fontSize: isMobile ? '13px' : '15px' }}>
+                        <span className="ms-2"> Track rankings, clicks, and traffic via Search Console and GA4; prepare SEO reports.</span>
+                      </li>
+                      <li className="companyli fs-6 mb-2" style={{ color: '#ffffff99', fontSize: isMobile ? '13px' : '15px' }}>
+                        <span className="ms-2">Assist in content planning, trending topic research, and basic Google Ads/PPC support.
+</span>
+                      </li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+                  {/* Job 3 */}  <div data-aos="fade-right" data-aos-offset="100" data-aos-easing="ease-in-sine" className="flex justify-center items-center">
+                <div className="d-flex align-items-center" style={{ marginTop: '30px' }}>
+                  <Circle width={12} height={12} stroke="gray" fill="#3D3D3D" strokeWidth={3} />
                   <span className="text-white fs-5 fw-bold ms-4" style={{ fontSize: isMobile ? '15px' : '18px' }}>Junior Web Developer</span>
                 </div>
                 <div className="company mt-1">
@@ -267,7 +308,7 @@ const ResumePageSection = ({ isVisible, sectionRef, isHovered, setIsHovered }) =
                         On-site
                       </li>
                       <li style={{ fontSize: isMobile ? '12px' : '14px', color: '#ffffff99', paddingLeft: '2px' }}>
-                     Sep 2026 – Present
+                     Sep 2026 – Nov 2026
                       </li>
                     </ul>
                   </div>
