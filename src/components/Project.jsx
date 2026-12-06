@@ -2,12 +2,16 @@
 import React from "react";
 import { ExternalLink, Github, MoveRight } from 'lucide-react';
 // Import project images
-import p1 from "../assets/p1.png";
-import p2 from "../assets/p2.png";
+import jacketpop from "../assets/jacketpop.png";
+import stayfitdeal from "../assets/stayfitdeal.png";
+import danezon from "../assets/danezon.png";
+import getthedeals from "../assets/gethedeals.png"; 
+import laravel from "../assets/laravel.svg"; 
 import p3 from "../assets/p3.png";
-import p4 from "../assets/p4.png";
+import artifinaccountants from "../assets/artifinaccountants.png";
 import boxingsite from "../assets/boxingsite.png";
 import chatbot from "../assets/personalchatbot.png";
+import s19 from "../assets/s19.png";
 import nodejs from "../assets/nodejs.png";
 import php from "../assets/php.png";
 import mysql from "../assets/mysql.png";
@@ -15,6 +19,7 @@ import pos from "../assets/pos.png";
 import m from "../assets/m.png";
 import woo from "../assets/woo.png";
 import h from "../assets/h.png";
+
 // Import skill icons
 import s1 from "../assets/s1.png";
 import s2 from "../assets/s2.png";
@@ -183,29 +188,29 @@ const ProjectCard = ({ link, badge, image, title, description, technologies, isD
 const ProjectPageSection = ({ trackRef, isDragging }) => {
   const projects = [
     {
-      link: "https://privsaaaa44.github.io/Eproject/home.html",
-      badge: "Web Design Project",
-      image: p1,
-      title: "Decor Delight Furniture Store",
-      description: "During my first semester end project at Aptech, I developed a responsive furniture e-commerce website featuring product browsing and custom furniture services, which strengthened my web development and UI/UX design skills.",
+      link: "https://jacketpop.com/",
+      badge: "Full Stack Project",
+      image: jacketpop,
+      title: "E Commerce Store",
+      description: "During my job, I developed a complete responsive furniture e-commerce website, including product browsing, product management, shopping cart, checkout functionality, and custom furniture services. I also handled the website's complete SEO optimization to improve its search engine visibility. This project strengthened my web development, UI/UX design, and SEO skills.",
       technologies: [
-        { icon: s4, name: "JavaScript", filter: 'invert(1) brightness(1.5) contrast(0.8)' },
-        { icon: s11, name: "Jquery", filter: 'brightness(0) invert(1)' },
-        { icon: s5, name: "JSON", filter: 'invert(1) brightness(1.5) contrast(0.8)' },
-        { icon: s3, name: "Bootstrap", filter: 'invert(1) brightness(1.5) contrast(0.8)' }
+        { icon: s9, name: "Wordpress", filter: 'invert(1) brightness(1.5) contrast(0.8)' },
+        { icon: s10, name: "Elementor", filter: 'brightness(0) invert(1)' },
+        { icon: s3, name: "WooCommerce", filter: 'invert(1) brightness(1.5) contrast(0.8)' },
+        { icon: h, name: "Hostinger", filter: 'invert(1) brightness(1.5) contrast(0.8)' }
       ]
     },
     {
-      link: "https://mywebmanagers.com/bnb-lisiting-management/",
-      badge: "CMS Blog Site",
-      image: p2,
-      title: "My Web Managers",
-      description: "During my internship at IJK Media, I developed a responsive CMS based blog website with integrated service browsing and custom web solutions, enhancing my WordPress development and content management expertise.",
+      link: "https://getthedeals.net/",
+      badge: "Full Stack Site",
+      image: getthedeals,
+      title: "Affiliate Marketing Store",
+      description: "During my job, I developed a complete Laravel-based affiliate marketing e-commerce website, including product listings, product management, affiliate functionality, and SEO optimization. I also handled the website's complete SEO setup to improve its search engine visibility. This project strengthened my Laravel development, e-commerce, and SEO skills.",
       technologies: [
-        { icon: s9, name: "Wordpress", filter: 'brightness(0) invert(1)' },
+        { icon: laravel, name: "Laravel", filter: 'brightness(0) invert(1)' },
         { icon: s10, name: "Elementor Pro", filter: 'brightness(0) invert(1)' },
         { icon: h, name: "Hostinger", filter: 'invert(1) brightness(1.5) contrast(0.8)' },
-        { icon: s11, name: "Jquery", filter: 'brightness(0) invert(1)' }
+        { icon: s19, name: "SEO", filter: 'brightness(0) invert(1)' }
       ]
     },
     {
@@ -213,7 +218,7 @@ const ProjectPageSection = ({ trackRef, isDragging }) => {
       badge: "Frontend Website",
       image: p3,
       title: "Flavora Restaurant Website",
-      description: "During this personal project, I created a restaurant website with online table reservation functionality, allowing customers to browse menus, view available time slots, and book tables through an intuitive interface.",
+      description: "During this personal project, I developed a responsive restaurant website with online table reservation functionality, allowing customers to browse menus, check available slots, and book tables through an intuitive interface. I handled its design and layouts, improving my frontend development and UI/UX design skills overall too.",
       technologies: [
         { icon: s6, name: "React.JSX", filter: 'brightness(0) invert(1)' },
         { icon: s3, name: "Bootstrap", filter: 'brightness(0) invert(1)' },
@@ -222,16 +227,16 @@ const ProjectPageSection = ({ trackRef, isDragging }) => {
       ]
     },
     {
-      link: "https://muhammadsadiq.vercel.app/",
+      link: "https://artifinaccountants.co.uk/",
       badge: "Frontend Website",
-      image: p4,
-      title: "Personal Portfolio",
-      description: "During this personal project, I created a responsive portfolio website showcasing my projects, skills, and experience, featuring smooth navigation, interactive elements, and modern design principles throughout.",
+      image: artifinaccountants,
+      title: "Agency Site",
+      description: "During my job, I developed a responsive website for an accounting firm using WordPress, customizing themes and implementing various functions to meet business requirements. I also worked on website design, page layouts, and functionality, strengthening my WordPress development, theme customization, and website management skills.",
       technologies: [
-        { icon: s6, name: "React.JSX", filter: 'brightness(0) invert(1)' },
-        { icon: s3, name: "Bootstrap", filter: 'brightness(0) invert(1)' },
-        { icon: s16, name: "Figma", filter: 'invert(1) brightness(1.5) contrast(0.8)' },
-        { icon: s18, name: "Vercel", filter: 'invert(1) brightness(1.5) contrast(0.8)' }
+        { icon: s9, name: "Wordpress", filter: 'brightness(0) invert(1)' },
+        { icon: s10, name: "Elementor", filter: 'brightness(0) invert(1)' },
+        { icon: h, name: "Hostinger", filter: 'invert(1) brightness(1.5) contrast(0.8)' },
+        { icon: s19, name: "SEO", filter: 'invert(1) brightness(1.5) contrast(0.8)' }
       ]
     },
     {
@@ -260,25 +265,25 @@ const ProjectPageSection = ({ trackRef, isDragging }) => {
         { icon: s18, name: "Vercel", filter: 'invert(1) brightness(1.5) contrast(0.8)' }
       ]
     },
-    {
-      link: "https://moviebookingsystem.liveblog365.com/index.php",
-      badge: "Full Stack Site",
-      image: m,
-      title: "Movie Booking System",
-      description: "During my personal WordPress project, I developed a responsive boxing website using WordPress, Elementor Pro, and WooCommerce. The website featured custom pages, WooCommerce functionality, and responsive layouts. I also fixed cache conflicts, plugin compatibility, publish button issues, and optimized website performance, delivering a complete WordPress eCommerce solution.",
+  {
+      link: "https://www.danezon.com/",
+      badge: "Full Stack Project",
+      image: danezon,
+      title: "E Commerce Store",
+      description: "During my job, I developed a complete responsive furniture e-commerce website, including product browsing, product management, shopping cart, checkout functionality, and custom furniture services. I also handled the website's complete SEO optimization to improve its search engine visibility. This project strengthened my web development, UI/UX design, and SEO skills.",
       technologies: [
-        { icon: php, name: "Core PHP", filter: 'brightness(0) invert(1)' },
-        { icon: mysql, name: "MYSQL", filter: 'brightness(0) invert(1)' },
-        { icon: s16, name: "Figma", filter: 'invert(1) brightness(1.5) contrast(0.8)' },
-        { icon: s18, name: "Vercel", filter: 'invert(1) brightness(1.5) contrast(0.8)' }
+        { icon: s9, name: "Wordpress", filter: 'invert(1) brightness(1.5) contrast(0.8)' },
+        { icon: s10, name: "Elementor", filter: 'brightness(0) invert(1)' },
+        { icon: s3, name: "WooCommerce", filter: 'invert(1) brightness(1.5) contrast(0.8)' },
+        { icon: h, name: "Hostinger", filter: 'invert(1) brightness(1.5) contrast(0.8)' }
       ]
     },
     {
-      link: "/boxingsitescreenshot.png",
+      link: "https://stayfitdeals.com/",
       badge: "Full Stack Site",
-      image: boxingsite,
-      title: "LiftLab Boxing Site",
-      description: "During my personal WordPress project, I developed a responsive boxing website using WordPress, Elementor Pro, and WooCommerce. The project included building custom pages, WooCommerce features, and responsive layouts. I also solved cache conflicts, publish button issues, slow website performance, and plugin compatibility while gaining hands-on experience in WordPress development.",
+      image: stayfitdeal,
+      title: "Affiliate Marketing Store",
+      description: "During my personal WordPress project, I developed a responsive affiliate marketing website using WordPress, Elementor Pro, and WooCommerce. The project included product listings, custom pages, affiliate links, and responsive layouts. I also worked on website customization, functionality, and SEO while gaining hands-on experience in WordPress development.",
       technologies: [
         { icon: s9, name: "Wordpress", filter: 'brightness(0) invert(1)' },
         { icon: s10, name: "Elementor Pro", filter: 'brightness(0) invert(1)' },
